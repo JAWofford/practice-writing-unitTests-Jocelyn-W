@@ -1,0 +1,23 @@
+{
+  "name": "practice-writing-unittests-jocelyn-w",
+  "version": "1.0.0",
+  "description": "",
+  "main": "cart.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JAWofford/practice-writing-unitTests-Jocelyn-W.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/JAWofford/practice-writing-unitTests-Jocelyn-W/issues"
+  },
+  "homepage": "https://github.com/JAWofford/practice-writing-unitTests-Jocelyn-W#readme",
+  "devDependencies": {
+    "jest": "^30.2.0"
+  }
+}
